@@ -2,7 +2,7 @@
 - 👀 I’m interested in UX/UI Design, Front-End Development, AI
 - 🌱 I am a full stack designer, creative lead, front-end dev
 - 💞️ I’m looking to collaborate on AI tools, digital design, and UX dev
-- 📫 You can reach me on LinkedIn at: www.linkedin.com/in/aisha-bowers-321997a
+- 📫 You can reach me on LinkedIn at: www.linkedin.com/in/aishabowers
 - ⚡ Fun fact: I love hiking and nature photography
 
 <!---
